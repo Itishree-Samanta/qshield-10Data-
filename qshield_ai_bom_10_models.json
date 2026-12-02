@@ -1,0 +1,170 @@
+{
+  "dataset_name": "QShield AI-BOM Small Model Inventory",
+  "dataset_version": "1.0",
+  "generated_date": "2026-12-02",
+  "record_count": 10,
+  "notice": "Synthetic test inventory with illustrative metadata and public model-card references. It does not include model weights, executable code, dependency manifests, or verified vulnerability results. Verify each model card before treating metadata as authoritative.",
+  "models": [
+    {
+      "id": "MODEL-001",
+      "name": "BERT Base Uncased",
+      "family": "BERT",
+      "task": "masked-language-modeling",
+      "framework": "PyTorch",
+      "publisher": "Google",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/google-bert/bert-base-uncased",
+      "license": "Apache-2.0",
+      "parameters": "110M",
+      "modality": [
+        "text"
+      ],
+      "metadata_status": "complete"
+    },
+    {
+      "id": "MODEL-002",
+      "name": "DistilBERT Base Uncased",
+      "family": "DistilBERT",
+      "task": "text-classification",
+      "framework": "PyTorch",
+      "publisher": "Hugging Face",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/distilbert/distilbert-base-uncased",
+      "license": "Apache-2.0",
+      "parameters": "66M",
+      "modality": [
+        "text"
+      ],
+      "metadata_status": "complete"
+    },
+    {
+      "id": "MODEL-003",
+      "name": "RoBERTa Base",
+      "family": "RoBERTa",
+      "task": "masked-language-modeling",
+      "framework": "PyTorch",
+      "publisher": "Facebook AI Research",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/FacebookAI/roberta-base",
+      "license": "MIT",
+      "parameters": "125M",
+      "modality": [
+        "text"
+      ],
+      "metadata_status": "partial"
+    },
+    {
+      "id": "MODEL-004",
+      "name": "T5 Small",
+      "family": "T5",
+      "task": "text-to-text-generation",
+      "framework": "PyTorch",
+      "publisher": "Google",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/google-t5/t5-small",
+      "license": "Apache-2.0",
+      "parameters": "60M",
+      "modality": [
+        "text"
+      ],
+      "metadata_status": "complete"
+    },
+    {
+      "id": "MODEL-005",
+      "name": "GPT-2",
+      "family": "GPT",
+      "task": "text-generation",
+      "framework": "PyTorch",
+      "publisher": "OpenAI",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/openai-community/gpt2",
+      "license": "MIT",
+      "parameters": "124M",
+      "modality": [
+        "text"
+      ],
+      "metadata_status": "complete"
+    },
+    {
+      "id": "MODEL-006",
+      "name": "ResNet-50",
+      "family": "ResNet",
+      "task": "image-classification",
+      "framework": "PyTorch",
+      "publisher": "Microsoft",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/microsoft/resnet-50",
+      "license": "MIT",
+      "parameters": "25.6M",
+      "modality": [
+        "image"
+      ],
+      "metadata_status": "needs-review"
+    },
+    {
+      "id": "MODEL-007",
+      "name": "ViT Base Patch16 224",
+      "family": "Vision Transformer",
+      "task": "image-classification",
+      "framework": "PyTorch",
+      "publisher": "Google",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/google/vit-base-patch16-224",
+      "license": "Apache-2.0",
+      "parameters": "86M",
+      "modality": [
+        "image"
+      ],
+      "metadata_status": "complete"
+    },
+    {
+      "id": "MODEL-008",
+      "name": "Whisper Tiny",
+      "family": "Whisper",
+      "task": "automatic-speech-recognition",
+      "framework": "PyTorch",
+      "publisher": "OpenAI",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/openai/whisper-tiny",
+      "license": "Apache-2.0",
+      "parameters": "39M",
+      "modality": [
+        "audio"
+      ],
+      "metadata_status": "complete"
+    },
+    {
+      "id": "MODEL-009",
+      "name": "CLIP ViT Base Patch32",
+      "family": "CLIP",
+      "task": "image-text-similarity",
+      "framework": "PyTorch",
+      "publisher": "OpenAI",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/openai/clip-vit-base-patch32",
+      "license": "MIT",
+      "parameters": "151M",
+      "modality": [
+        "image",
+        "text"
+      ],
+      "metadata_status": "partial"
+    },
+    {
+      "id": "MODEL-010",
+      "name": "YOLOS Tiny",
+      "family": "YOLOS",
+      "task": "object-detection",
+      "framework": "PyTorch",
+      "publisher": "Hugging Face",
+      "version": "1.0.0",
+      "source": "https://huggingface.co/hustvl/yolos-tiny",
+      "license": "MIT",
+      "parameters": "6.5M",
+      "modality": [
+        "image"
+      ],
+      "metadata_status": "needs-review"
+    }
+  ]
+}
